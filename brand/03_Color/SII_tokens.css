@@ -1,0 +1,31 @@
+/* SII brand tokens · from sci-intelligence.org, December 2026 */
+:root {
+  --sii-sii-blue: #1848D0;  /* The dot, links, the one saturated colour. Logo full stop on light grounds. */
+  --sii-blue-on-dark: #5B82FF;  /* The dot and logo full stop on slate or black. */
+  --sii-bright-blue: #3D74F0;  /* Hover and focus states, live labels on paper. */
+  --sii-specimen-blue: #2956D3;  /* Ground of the point-cloud specimen images. */
+  --sii-diagram-blue: #80B1EE;  /* Ground of diagrams and blueprint panels. */
+  --sii-diagram-side: #3F7EE6;  /* Narrow side strip next to a diagram panel. */
+  --sii-statement-blue: #D3E2FB;  /* Ground of mission and statement sections. */
+  --sii-paper: #F9FAFD;  /* Default page ground. */
+  --sii-mist: #E3EFFB;  /* Alternate section ground. */
+  --sii-slate: #2F3641;  /* Dark sections and footer. */
+  --sii-ink: #15181C;  /* Headlines and body text on paper. */
+  --sii-ink-soft: #5D6773;  /* Body copy and secondary text. */
+  --sii-ink-faint: #8A94A0;  /* Captions and inactive labels. */
+  --sii-navy: #0F1E4A;  /* Text on statement blue. */
+  --sii-tint: #CAD6FB;  /* Highlight and soft button fill. */
+  --sii-hairline: rgba(64,130,235,.24);  /* All rules and frame lines on light grounds. Never grey. */
+  --sii-sans: 'Geist', -apple-system, 'Helvetica Neue', Arial, sans-serif;
+  --sii-serif: 'Newsreader', Georgia, serif;   /* italic accent word only */
+  --sii-mono: 'Geist Mono', ui-monospace, Menlo, monospace;
+  --sii-ease: cubic-bezier(.16,1,.3,1);
+}
+
+/* Type */
+.sii-display { font: 300 88px/1.0 var(--sii-sans); letter-spacing: -.048em; }
+.sii-title   { font: 300 46px/1.08 var(--sii-sans); letter-spacing: -.036em; }
+.sii-title-s { font: 300 28px/1.16 var(--sii-sans); letter-spacing: -.026em; }
+.sii-body    { font: 400 16px/1.4 var(--sii-sans); letter-spacing: .01em; color: var(--sii-ink-soft); }
+.sii-label   { font: 400 11px/1 var(--sii-mono); letter-spacing: .12em; text-transform: uppercase; }
+.sii-accent  { font-family: var(--sii-serif); font-style: italic; font-weight: 300; letter-spacing: -.018em; }

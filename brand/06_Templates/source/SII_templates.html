@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<style>
+@font-face { font-family: 'Geist'; src: url('../../02_Fonts/Geist/Geist-Light.ttf'); font-weight: 300; }
+@font-face { font-family: 'Geist'; src: url('../../02_Fonts/Geist/Geist-Regular.ttf'); font-weight: 400; }
+@font-face { font-family: 'Geist Mono'; src: url('../../02_Fonts/Geist/GeistMono-Regular.ttf'); font-weight: 400; }
+@font-face { font-family: 'Newsreader'; src: url('../../02_Fonts/Newsreader/Newsreader-LightItalic.ttf'); font-weight: 300; font-style: italic; }
+:root { --px: url('../../04_Elements/SII_pixel-grain_tile_160.png'); --blue: #1848d0; --line: rgba(64,130,235,.24); }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #999; padding: 20px; display: flex; flex-direction: column; gap: 20px; align-items: flex-start; font-family: 'Geist'; -webkit-font-smoothing: antialiased; }
+.f { position: relative; overflow: hidden; flex: none; }
+.s1920 { width: 1920px; height: 1080px; }
+.lab { font: 400 15px/1 'Geist Mono', monospace; letter-spacing: .12em; text-transform: uppercase; }
+.d { display: inline-block; width: 9px; height: 9px; border-radius: 50%; background: var(--blue); margin-right: 14px; vertical-align: 1px; }
+.it { font-family: 'Newsreader'; font-style: italic; font-weight: 300; letter-spacing: -.02em; padding-right: .04em; }
+.dot { display: inline-block; width: .19em; height: .19em; border-radius: 50%; background: var(--blue); margin-left: .05em; }
+.diag { background-color: #80b1ee; background-image: var(--px), linear-gradient(rgba(255,255,255,.2) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.2) 1px, transparent 1px), linear-gradient(rgba(255,255,255,.08) 1px, transparent 1px), linear-gradient(90deg, rgba(255,255,255,.08) 1px, transparent 1px); background-size: 160px 160px, 120px 120px, 120px 120px, 24px 24px, 24px 24px; }
+.spec { background: var(--px) 0 0 / 160px, #2956d3; }
+.stmt { background-color: #d3e2fb; background-image: radial-gradient(ellipse at 50% 40%, rgba(255,255,255,.7), rgba(255,255,255,0) 60%), radial-gradient(rgba(39,81,201,.2) 1.1px, transparent 1.3px); background-size: 100% 100%, 24px 24px; }
+.slate { background: #2f3641; }
+.paper { background: #f9fafd; }
+.brk::before, .brk::after { content: ''; position: absolute; width: 30px; height: 30px; border: 2px solid var(--blue); }
+.brk::before { left: 64px; top: 64px; border-right: 0; border-bottom: 0; }
+.brk::after { right: 64px; bottom: 64px; border-left: 0; border-top: 0; }
+img.cover { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+</style>
+</head>
+<body>
+<!-- backgrounds -->
+<div class="f s1920 diag" id="bg-diagram"></div>
+<div class="f s1920 spec" id="bg-specimen"></div>
+<div class="f s1920 stmt brk" id="bg-statement"></div>
+<div class="f s1920 slate" id="bg-slate"></div>
+
+<!-- X header 1500 x 500 -->
+<div class="f spec" id="x-header" style="width:1500px;height:500px">
+  <img class="cover" src="../../05_Imagery/Specimens/SII_specimen_weave_wide.jpg" alt="" style="object-position:50% 50%">
+  <div style="position:absolute;right:48px;top:44px;color:#fff" class="lab"><span class="d" style="background:#fff"></span>sci-intelligence.org</div>
+</div>
+
+<!-- LinkedIn 1584 x 396 -->
+<div class="f spec" id="li-banner" style="width:1584px;height:396px">
+  <img class="cover" src="../../05_Imagery/Specimens/SII_specimen_network2_wide.jpg" alt="">
+  <div style="position:absolute;right:56px;bottom:48px;color:#fff;text-align:right">
+    <p style="font:300 44px/1.05 Geist;letter-spacing:-.04em">The open frontier of<br>scientific <span class="it">intelligence</span><span class="dot" style="background:#fff"></span></p>
+  </div>
+</div>
+
+<!-- slide cover, blank -->
+<div class="f s1920 paper" id="slide-cover-blank">
+  <img src="../../01_Logo/Wordmark/SII_wordmark_stacked_ink.svg" style="position:absolute;left:84px;top:72px;width:330px" alt="">
+  <div style="position:absolute;right:0;top:0;bottom:0;width:820px" class="spec"><img class="cover" src="../../05_Imagery/Specimens/SII_specimen_radiolaria_square.jpg" alt=""></div>
+</div>
+
+<!-- slide cover, example -->
+<div class="f s1920 paper" id="slide-cover-example">
+  <img src="../../01_Logo/Wordmark/SII_wordmark_stacked_ink.svg" style="position:absolute;left:84px;top:72px;width:330px" alt="">
+  <div style="position:absolute;left:120px;bottom:120px;width:900px">
+    <p class="lab" style="color:#5d6773;margin-bottom:40px"><span class="d"></span>Briefing · January 2027</p>
+    <h1 style="font:300 104px/1 Geist;letter-spacing:-.05em;color:#15181c">How we evaluate<br>AI in <span class="it">science</span><span class="dot"></span></h1>
+  </div>
+  <div style="position:absolute;right:0;top:0;bottom:0;width:820px" class="spec"><img class="cover" src="../../05_Imagery/Specimens/SII_specimen_radiolaria_square.jpg" alt=""></div>
+</div>
+
+<!-- slide content, blank -->
+<div class="f s1920 paper" id="slide-content-blank">
+  <div style="position:absolute;left:0;right:0;top:96px;border-top:1px solid var(--line)"></div>
+  <div style="position:absolute;left:0;right:0;bottom:96px;border-top:1px solid var(--line)"></div>
+  <img src="../../01_Logo/Compact_mark_SII/SII_mark_ink.svg" style="position:absolute;left:112px;bottom:32px;width:64px" alt="">
+  <p class="lab" style="position:absolute;right:120px;bottom:58px;color:#8a94a0">Scientific Intelligence Institute</p>
+</div>
+
+<!-- slide section, statement -->
+<div class="f s1920 stmt brk" id="slide-section-blank">
+  <img src="../../01_Logo/Compact_mark_SII/SII_mark_ink.svg" style="position:absolute;left:50%;bottom:48px;width:64px;margin-left:-32px" alt="">
+</div>
+</body>
+</html>

@@ -1,0 +1,344 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>SII Brand Guidelines · December 2026</title>
+<style>
+@font-face { font-family: 'Geist'; src: url('../../02_Fonts/Geist/Geist-Light.ttf'); font-weight: 300; }
+@font-face { font-family: 'Geist'; src: url('../../02_Fonts/Geist/Geist-Regular.ttf'); font-weight: 400; }
+@font-face { font-family: 'Geist'; src: url('../../02_Fonts/Geist/Geist-Medium.ttf'); font-weight: 500; }
+@font-face { font-family: 'Geist Mono'; src: url('../../02_Fonts/Geist/GeistMono-Regular.ttf'); font-weight: 400; }
+@font-face { font-family: 'Newsreader'; src: url('../../02_Fonts/Newsreader/Newsreader-LightItalic.ttf'); font-weight: 300; font-style: italic; }
+:root {
+  --blue: #1848d0; --blue-dark: #5b82ff; --bright: #3d74f0; --spec: #2956d3; --diag: #80b1ee; --side: #3f7ee6; --stmt: #d3e2fb;
+  --paper: #f9fafd; --mist: #e3effb; --slate: #2f3641; --ink: #15181c; --soft: #5d6773; --faint: #8a94a0; --navy: #0f1e4a; --tint: #cad6fb;
+  --line: rgba(64,130,235,.24); --line-d: rgba(150,190,255,.18);
+  --px: url('../../04_Elements/SII_pixel-grain_tile_160.png');
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { background: #c9ced6; font-family: 'Geist', sans-serif; color: var(--ink); -webkit-font-smoothing: antialiased; }
+.pg { width: 1600px; height: 900px; margin: 24px auto; background: var(--paper); position: relative; overflow: hidden; display: flex; flex-direction: column; padding: 0 80px 64px; }
+.pg.mist { background: var(--mist); } .pg.slate { background: var(--slate); color: #f9fafd; } .pg.stmt { background: var(--stmt); }
+.top { height: 64px; flex: none; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid var(--line); margin: 0 -80px 0; padding: 0 80px; }
+.slate .top { border-color: var(--line-d); }
+.lab { font: 400 12px/1 'Geist Mono', monospace; letter-spacing: .12em; text-transform: uppercase; color: var(--soft); }
+.slate .lab { color: rgba(249,250,253,.6); }
+.lab.b { color: var(--blue); } .slate .lab.b { color: var(--blue-dark); }
+.lab .d, .d { display: inline-block; width: 7px; height: 7px; border-radius: 50%; background: var(--blue); margin-right: 10px; vertical-align: 1px; }
+.slate .d { background: var(--blue-dark); }
+h1 { font: 300 96px/1 'Geist'; letter-spacing: -.05em; }
+h2 { font: 300 56px/1.04 'Geist'; letter-spacing: -.04em; }
+h3 { font: 400 22px/1.25 'Geist'; letter-spacing: -.015em; }
+.it { font-family: 'Newsreader', serif; font-style: italic; font-weight: 300; letter-spacing: -.02em; padding-right: .04em; }
+.dot { display: inline-block; width: .19em; height: .19em; border-radius: 50%; background: var(--blue); margin-left: .05em; }
+.slate .dot { background: var(--blue-dark); }
+p { font: 400 17px/1.45 'Geist'; color: var(--soft); letter-spacing: .005em; }
+.slate p { color: rgba(249,250,253,.68); }
+.head { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; padding: 52px 0 36px; align-items: end; }
+.head p { max-width: 600px; }
+.body { flex: 1; min-height: 0; }
+.cols { display: grid; gap: 28px; }
+.c2 { grid-template-columns: 1fr 1fr; } .c3 { grid-template-columns: repeat(3, 1fr); } .c4 { grid-template-columns: repeat(4, 1fr); }
+.rule { border-top: 1px solid var(--line); padding-top: 18px; }
+.slate .rule { border-color: var(--line-d); }
+.rule h3 { margin: 10px 0 8px; }
+.rule p { font-size: 15.5px; }
+.panel { background: #fff; box-shadow: 0 0 0 1px var(--line); display: grid; place-items: center; position: relative; }
+.k { position: absolute; left: 16px; top: 14px; }
+img.fig { width: 100%; height: 100%; object-fit: cover; display: block; }
+.br { position: relative; }
+.br::before, .br::after { content: ''; position: absolute; width: 18px; height: 18px; border: 1.5px solid var(--blue); pointer-events: none; }
+.br::before { left: -10px; top: -10px; border-right: 0; border-bottom: 0; }
+.br::after { right: -10px; bottom: -10px; border-left: 0; border-top: 0; }
+.mono { font: 400 13px/1.5 'Geist Mono'; letter-spacing: .04em; color: var(--soft); }
+table { border-collapse: collapse; width: 100%; }
+td { border-top: 1px solid var(--line); padding: 13px 16px 13px 0; vertical-align: baseline; font: 400 15.5px/1.35 'Geist'; color: var(--soft); }
+td:first-child { color: var(--ink); width: 30%; }
+.no { color: #b4552d; }
+table.big td { padding: 21px 16px 21px 0; font-size: 18px; }
+table.big td:first-child { font-size: 18px; }
+</style>
+</head>
+<body>
+
+<!-- 01 COVER -->
+<section class="pg" id="p01" style="padding:0">
+  <div style="display:grid;grid-template-columns:1fr 820px;height:100%">
+    <div style="padding:64px 80px;display:flex;flex-direction:column;justify-content:space-between">
+      <img src="../../01_Logo/Wordmark/SII_wordmark_stacked_ink.svg" alt="Scientific Intelligence Institute" style="width:300px;margin:-20px 0 0 -22px">
+      <div>
+        <p class="lab" style="margin-bottom:28px"><span class="d"></span>Brand guidelines · December 2026</p>
+        <h1>The open frontier<br>of scientific <span class="it">intelligence</span><span class="dot"></span></h1>
+      </div>
+      <p class="lab">Version 1.0 · sci-intelligence.org</p>
+    </div>
+    <div style="position:relative;background:var(--spec)">
+      <img class="fig" src="../../05_Imagery/Specimens/SII_specimen_radiolaria_square.jpg" alt="">
+      <div style="position:absolute;left:48px;bottom:48px;width:300px;padding:16px 18px;color:#fff;background:rgba(22,58,176,.66)" class="brw">
+        <p class="lab" style="color:#fff;margin-bottom:12px"><span class="d" style="background:#fff"></span>Kit contents</p>
+        <p style="color:#fff;font-size:15px;line-height:1.6">Logo · Fonts · Colour · Elements<br>Imagery · Motion · Templates</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 02 WHO WE ARE -->
+<section class="pg" id="p02">
+  <div class="top"><span class="lab">SII Brand Guidelines</span><span class="lab">02 · Who we are</span></div>
+  <div class="head"><div><p class="lab b" style="margin-bottom:22px"><span class="d"></span>The idea</p><h2>One institute,<br>three verbs</h2></div>
+    <p>We work with scientists to define the questions that matter most and measure what artificial intelligence can do in science. Everything in this kit serves that sentence.</p></div>
+  <div class="body cols c3">
+    <div class="rule"><p class="lab b">Define</p><h3>Grand Challenges</h3><p>Open questions in science, and the evidence scientists agree in advance would settle each one.</p></div>
+    <div class="rule"><p class="lab b">Measure</p><h3>The Index</h3><p>What AI can do in scientific research, assessed as three abilities: understanding, judgment and discovery.</p></div>
+    <div class="rule"><p class="lab b">Verify</p><h3>Blind evaluation</h3><p>Predictions are sealed before the outcome is known and scored by independent reviewers against experimental results.</p></div>
+  </div>
+  <div class="cols c3" style="margin-top:28px">
+    <div class="rule"><p class="lab">Name</p><p style="margin-top:10px;color:var(--ink)">Scientific Intelligence Institute on first mention, then SII or the Institute.</p></div>
+    <div class="rule"><p class="lab">Tagline</p><p style="margin-top:10px;color:var(--ink)">The open frontier of scientific intelligence.</p></div>
+    <div class="rule"><p class="lab">Status</p><p style="margin-top:10px;color:var(--ink)">A nonprofit research institute. We start in the life sciences.</p></div>
+  </div>
+</section>
+
+<!-- 03 WORDMARK -->
+<section class="pg" id="p03">
+  <div class="top"><span class="lab">SII Brand Guidelines</span><span class="lab">03 · Logo</span></div>
+  <div class="head"><div><p class="lab b" style="margin-bottom:22px"><span class="d"></span>The wordmark</p><h2>Our name, ending<br>in a full <span class="it">stop</span></h2></div>
+    <p>The wordmark is the full name set in Geist Light with one blue full stop. Use the files in 01_Logo. Never retype it. Blue #1848D0 on light grounds, #5B82FF on dark.</p></div>
+  <div class="body cols" style="grid-template-columns:1.55fr 1fr">
+    <div style="display:grid;grid-template-rows:1fr 1fr;gap:20px">
+      <div class="panel"><span class="lab k">Horizontal</span><img src="../../01_Logo/Wordmark/SII_wordmark_horizontal_ink.svg" style="width:78%" alt=""></div>
+      <div class="panel" style="background:var(--slate);box-shadow:none"><span class="lab k" style="color:rgba(249,250,253,.6)">On dark</span><img src="../../01_Logo/Wordmark/SII_wordmark_horizontal_white.svg" style="width:78%" alt=""></div>
+    </div>
+    <div class="panel"><span class="lab k">Stacked</span>
+      <div style="position:relative">
+        <img src="../../01_Logo/Wordmark/SII_wordmark_stacked_ink.svg" style="width:300px;display:block" alt="">
+      </div>
+      <p class="mono" style="position:absolute;left:16px;bottom:14px;right:16px">Clear space: keep one cap height of S clear on every side.<br>Minimum: horizontal 160 px / 40 mm, stacked 96 px / 24 mm.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 04 LOGO BY SIZE -->
+<section class="pg" id="p04">
+  <div class="top"><span class="lab">SII Brand Guidelines</span><span class="lab">04 · Logo by size</span></div>
+  <div class="head"><div><p class="lab b" style="margin-bottom:22px"><span class="d"></span>Which logo where</p><h2>Full name, then SII,<br>then <span class="it">S</span></h2></div>
+    <p>Pick the logo by how large it will appear. When there is room for the full name, use it. The compact mark SII. carries the name into small spaces. S. exists only for browser tabs.</p></div>
+  <div class="body cols c3">
+    <div style="display:flex;flex-direction:column;gap:18px">
+      <div class="panel" style="height:250px"><img src="../../01_Logo/Wordmark/SII_wordmark_stacked_ink.svg" style="width:220px" alt=""></div>
+      <div class="rule" style="padding-top:14px"><p class="lab b">160 px wide and up</p><h3>Full wordmark</h3><p>Website header, first page of documents, slide covers, letterhead, email signature.</p></div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:18px">
+      <div class="panel" style="height:250px;grid-template-columns:auto auto auto;gap:28px;align-content:center;justify-content:center">
+        <img src="../../01_Logo/Compact_mark_SII/SII_mark_on-blue.svg" style="width:150px" alt="">
+        <img src="../../01_Logo/Compact_mark_SII/SII_mark_on-paper.svg" style="width:96px;box-shadow:0 0 0 1px var(--line)" alt="">
+        <img src="../../01_Logo/Compact_mark_SII/SII_mark_on-blue.svg" style="width:40px" alt="">
+      </div>
+      <div class="rule" style="padding-top:14px"><p class="lab b">32 px and up</p><h3>Compact mark SII.</h3><p>Avatars on X, LinkedIn and WeChat, app icons, slide footers, social posts, compact headers.</p></div>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:18px">
+      <div class="panel" style="height:250px;grid-template-columns:auto auto auto;gap:34px;align-content:center;justify-content:center">
+        <img src="../../01_Logo/Favicon_S/SII_favicon_S_ink.svg" style="width:64px" alt="">
+        <img src="../../01_Logo/Favicon_S/SII_favicon_S_ink.svg" style="width:32px" alt="">
+        <img src="../../01_Logo/Favicon_S/SII_favicon_S_ink.svg" style="width:16px" alt="">
+      </div>
+      <div class="rule" style="padding-top:14px"><p class="lab b">16 to 24 px only</p><h3>Favicon S.</h3><p>Browser tabs and bookmarks, where the two I strokes of SII would blur. Never used as a logo elsewhere.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 LOGO DON'TS -->
+<section class="pg" id="p05">
+  <div class="top"><span class="lab">SII Brand Guidelines</span><span class="lab">05 · Logo misuse</span></div>
+  <div class="head"><div><p class="lab b" style="margin-bottom:22px"><span class="d"></span>Keep it intact</p><h2>Six things we never <span class="it">do</span></h2></div>
+    <p>The wordmark works because it is plain. Every change below makes it look like someone else's.</p></div>
+  <div class="body cols c3" style="grid-template-rows:1fr 1fr">
+    <div class="panel"><img src="../../01_Logo/Wordmark/SII_wordmark_stacked_ink.svg" style="width:200px;filter:hue-rotate(150deg) saturate(3)" alt=""><p class="mono no" style="position:absolute;left:16px;bottom:12px">Recolour the full stop</p></div>
+    <div class="panel"><img src="../../01_Logo/Wordmark/SII_wordmark_stacked_ink.svg" style="width:200px;transform:scaleX(1.45)" alt=""><p class="mono no" style="position:absolute;left:16px;bottom:12px">Stretch or squeeze</p></div>
+    <div class="panel"><img src="../../01_Logo/Wordmark/SII_wordmark_stacked_ink.svg" style="width:200px;filter:drop-shadow(4px 6px 6px rgba(0,0,0,.35))" alt=""><p class="mono no" style="position:absolute;left:16px;bottom:12px">Add shadows, glow or outlines</p></div>
+    <div class="panel" style="overflow:hidden"><img class="fig" src="../../05_Imagery/Specimens/SII_specimen_network2_square.jpg" style="position:absolute;inset:0" alt=""><img src="../../01_Logo/Wordmark/SII_wordmark_stacked_ink.svg" style="width:200px;position:relative" alt=""><p class="mono" style="position:absolute;left:16px;bottom:12px;color:#fff">Place dark ink on busy imagery</p></div>
+    <div class="panel"><div style="font:300 46px/1.05 Georgia,serif;letter-spacing:-.01em">Scientific<br>Intelligence<br>Institute<span style="color:var(--blue)">.</span></div><p class="mono no" style="position:absolute;left:16px;bottom:12px">Retype it in another font</p></div>
+    <div class="panel"><div style="display:flex;align-items:center;gap:18px"><img src="../../01_Logo/Favicon_S/SII_favicon_S_ink.svg" style="width:72px" alt=""><span style="font:300 30px/1 Geist;letter-spacing:-.03em">Institute</span></div><p class="mono no" style="position:absolute;left:16px;bottom:12px">Use S. as a logo above 24 px</p></div>
+  </div>
+</section>
+
+<!-- 06 COLOUR -->
+<section class="pg" id="p06">
+  <div class="top"><span class="lab">SII Brand Guidelines</span><span class="lab">06 · Colour</span></div>
+  <div class="head" style="padding-bottom:28px"><div><p class="lab b" style="margin-bottom:22px"><span class="d"></span>Palette</p><h2>Quiet grounds,<br>one saturated <span class="it">blue</span></h2></div>
+    <p>Paper and mist carry most pages. SII Blue is the only saturated colour and stays small: the dot, links, the current step. Large blue areas use the lighter surface blues or specimen imagery. Hairlines are blue at 24%, never grey.</p></div>
+  <div style="display:flex;height:34px;margin-bottom:22px;box-shadow:0 0 0 1px var(--line)">
+    <div style="flex:38;background:var(--paper)"></div><div style="flex:18;background:var(--mist)"></div><div style="flex:9;background:var(--stmt)"></div><div style="flex:9;background:var(--diag)"></div><div style="flex:12;background:var(--spec)"></div><div style="flex:10;background:var(--slate)"></div><div style="flex:3;background:var(--ink)"></div><div style="flex:1;background:var(--blue)"></div>
+  </div>
+  <div class="body cols" style="grid-template-columns:repeat(6,1fr);grid-template-rows:1fr 1fr;gap:16px">
+    <div style="background:var(--blue);color:#fff;padding:16px;display:flex;flex-direction:column;justify-content:space-between"><p class="lab" style="color:#fff">SII Blue</p><p class="mono" style="color:#fff">#1848D0<br>The dot, links</p></div>
+    <div style="background:var(--blue-dark);color:#fff;padding:16px;display:flex;flex-direction:column;justify-content:space-between"><p class="lab" style="color:#fff">Blue on dark</p><p class="mono" style="color:#fff">#5B82FF<br>Dot on slate</p></div>
+    <div style="background:var(--spec);color:#fff;padding:16px;display:flex;flex-direction:column;justify-content:space-between"><p class="lab" style="color:#fff">Specimen blue</p><p class="mono" style="color:#fff">#2956D3<br>Image grounds</p></div>
+    <div style="background:var(--diag);padding:16px;display:flex;flex-direction:column;justify-content:space-between"><p class="lab" style="color:var(--navy)">Diagram blue</p><p class="mono" style="color:var(--navy)">#80B1EE<br>Diagram panels</p></div>
+    <div style="background:var(--stmt);padding:16px;display:flex;flex-direction:column;justify-content:space-between"><p class="lab" style="color:var(--navy)">Statement blue</p><p class="mono" style="color:var(--navy)">#D3E2FB<br>Mission sections</p></div>
+    <div style="background:var(--tint);padding:16px;display:flex;flex-direction:column;justify-content:space-between"><p class="lab" style="color:var(--navy)">Tint</p><p class="mono" style="color:var(--navy)">#CAD6FB<br>Soft buttons</p></div>
+    <div style="background:var(--paper);box-shadow:0 0 0 1px var(--line);padding:16px;display:flex;flex-direction:column;justify-content:space-between"><p class="lab">Paper</p><p class="mono">#F9FAFD<br>Default ground</p></div>
+    <div style="background:var(--mist);padding:16px;display:flex;flex-direction:column;justify-content:space-between"><p class="lab">Mist</p><p class="mono">#E3EFFB<br>Alternate ground</p></div>
+    <div style="background:var(--slate);padding:16px;display:flex;flex-direction:column;justify-content:space-between"><p class="lab" style="color:#fff">Slate</p><p class="mono" style="color:rgba(255,255,255,.75)">#2F3641<br>Dark sections</p></div>
+    <div style="background:var(--ink);padding:16px;display:flex;flex-direction:column;justify-content:space-between"><p class="lab" style="color:#fff">Ink</p><p class="mono" style="color:rgba(255,255,255,.75)">#15181C<br>Headlines</p></div>
+    <div style="background:var(--soft);padding:16px;display:flex;flex-direction:column;justify-content:space-between"><p class="lab" style="color:#fff">Ink soft</p><p class="mono" style="color:rgba(255,255,255,.8)">#5D6773<br>Body copy</p></div>
+    <div style="background:var(--navy);padding:16px;display:flex;flex-direction:column;justify-content:space-between"><p class="lab" style="color:#fff">Navy</p><p class="mono" style="color:rgba(255,255,255,.75)">#0F1E4A<br>Text on statement blue</p></div>
+  </div>
+</section>
+
+<!-- 07 TYPE -->
+<section class="pg" id="p07">
+  <div class="top"><span class="lab">SII Brand Guidelines</span><span class="lab">07 · Typography</span></div>
+  <div class="head" style="padding-bottom:30px"><div><p class="lab b" style="margin-bottom:22px"><span class="d"></span>Type</p><h2>Light headlines,<br>one italic <span class="it">word</span></h2></div>
+    <p>Geist is the face of the wordmark and of everything we write. Newsreader Light Italic appears once per headline, on the last word, and in quotations. Nothing is ever bold. All fonts are free to use under the SIL Open Font License and sit in 02_Fonts.</p></div>
+  <div class="body cols" style="grid-template-columns:1.25fr 1fr;gap:56px">
+    <div style="border-top:1px solid var(--line);padding-top:26px">
+      <p style="font:300 84px/1 Geist;letter-spacing:-.048em;color:var(--ink)">Aa Bb 0123</p>
+      <p style="font:300 40px/1.1 Geist;letter-spacing:-.036em;color:var(--ink);margin-top:26px">Does AI see what the<br>microscope <span class="it">shows</span><span class="dot"></span></p>
+      <p style="font:400 17px/1.45 Geist;margin-top:26px;max-width:560px">Body copy is Geist Regular at 16 to 18 px with 1.4 line height. Write in short sentences and sentence case.</p>
+      <p class="lab b" style="margin-top:26px"><span class="d"></span>Labels are Geist Mono, uppercase, 11 to 13 px, tracking 12%</p>
+    </div>
+    <table>
+      <tr><td>Display</td><td>Geist Light 88 / 88 · tracking −4.8%</td></tr>
+      <tr><td>Title</td><td>Geist Light 46 / 50 · tracking −3.6%</td></tr>
+      <tr><td>Small title</td><td>Geist Light 28 / 32 · tracking −2.6%</td></tr>
+      <tr><td>Subhead</td><td>Geist Regular 20 / 26 · tracking −1.6%</td></tr>
+      <tr><td>Body</td><td>Geist Regular 16 / 22 · tracking +1%</td></tr>
+      <tr><td>Label</td><td>Geist Mono 11 · uppercase · tracking +12%</td></tr>
+      <tr><td>Accent word</td><td>Newsreader Light Italic, last word of a headline only</td></tr>
+      <tr><td>Slides and Word</td><td>Same faces; titles 40 to 60 pt Geist Light, body 16 to 20 pt</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- 08 THE DOT -->
+<section class="pg slate" id="p08">
+  <div class="top"><span class="lab">SII Brand Guidelines</span><span class="lab">08 · The blue dot</span></div>
+  <div class="head"><div><p class="lab b" style="margin-bottom:22px"><span class="d"></span>Our signature</p><h2>The dot marks what<br>is <span class="it">live</span><span class="dot"></span></h2></div>
+    <p>The full stop of the wordmark is our one recurring element. It ends headlines, marks what is selected or in progress, and travels through diagrams step by step. One dot per view. It never scatters as decoration.</p></div>
+  <div class="body cols c4">
+    <div class="rule"><div style="height:120px;display:flex;align-items:center"><span style="font:300 56px/1 Geist;letter-spacing:-.04em">Verify<span class="dot"></span></span></div><p class="lab b">01 · Ends a statement</p><p style="margin-top:10px">Headlines and the wordmark close with the dot, never with a grey period.</p></div>
+    <div class="rule"><div style="height:120px;display:flex;align-items:center;gap:14px"><span style="width:22px;height:22px;border-radius:50%;box-shadow:0 0 0 1.5px #fff;display:grid;place-items:center"><i style="width:9px;height:9px;border-radius:50%;background:#fff"></i></span><span class="lab" style="background:#fff;color:var(--blue);padding:8px 11px">Index in development</span></div><p class="lab b">02 · Marks status</p><p style="margin-top:10px">A live dot sits beside status chips, eyebrows and the active tab.</p></div>
+    <div class="rule"><div style="height:120px;display:flex;align-items:center"><img src="../../04_Elements/SII_flow-line.svg" style="width:300px" alt=""></div><p class="lab b">03 · Travels</p><p style="margin-top:10px">In diagrams one dot hops along the path and lights each box it reaches.</p></div>
+    <div class="rule"><div style="height:120px;display:flex;align-items:center;gap:18px"><span class="lab" style="color:#fff;border:1px solid rgba(255,255,255,.3);padding:12px 14px">Read the method <i style="display:inline-block;width:8px;height:8px;border-radius:50%;background:#fff;margin-left:10px"></i></span></div><p class="lab b">04 · Points onward</p><p style="margin-top:10px">Buttons and links end in a small dot that moves right on hover.</p></div>
+  </div>
+</section>
+
+<!-- 09 ELEMENTS -->
+<section class="pg" id="p09">
+  <div class="top"><span class="lab">SII Brand Guidelines</span><span class="lab">09 · Elements</span></div>
+  <div class="head" style="padding-bottom:30px"><div><p class="lab b" style="margin-bottom:22px"><span class="d"></span>Building blocks</p><h2>Brackets, lattice,<br>fine <span class="it">grain</span></h2></div>
+    <p>Annotations sit in open corner brackets, never closed boxes. Blue grounds carry a static pixel grain and a dot or line lattice, as on lab paper. Vector files are in 04_Elements.</p></div>
+  <div class="body cols" style="grid-template-columns:1.6fr 1fr;gap:28px">
+    <div style="position:relative;overflow:hidden;box-shadow:0 0 0 1px var(--line)"><img class="fig" src="fig/hero-band.jpg" alt="" style="object-position:0 50%"></div>
+    <div style="display:grid;grid-template-rows:repeat(3,1fr);gap:14px">
+      <div class="rule" style="padding-top:12px"><p class="lab b">Corner brackets</p><p style="margin-top:8px;font-size:15px">12 px arms, 1.5 px line. White on blue, bright blue on paper. Use them for specimen labels, readouts and diagram boxes.</p></div>
+      <div class="rule" style="padding-top:12px"><p class="lab b">Lattice and grain</p><p style="margin-top:8px;font-size:15px">24 px dot or line lattice over a 160 px pixel-grain tile. Static. Never animate a texture.</p></div>
+      <div class="rule" style="padding-top:12px"><p class="lab b">Hairlines and frame</p><p style="margin-top:8px;font-size:15px">Content sits in one frame with 1 px edge lines. Columns divide it into halves and thirds.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 10 DIAGRAMS -->
+<section class="pg mist" id="p10">
+  <div class="top"><span class="lab">SII Brand Guidelines</span><span class="lab">10 · Diagrams</span></div>
+  <div class="head" style="padding-bottom:30px"><div><p class="lab b" style="margin-bottom:22px"><span class="d"></span>Blueprints</p><h2>Diagrams read like<br>a lab <span class="it">protocol</span></h2></div>
+    <p>Process diagrams sit on diagram blue with grid and grain. Boxes have corner brackets and mono labels; dashed lines carry the flow; one dot walks the steps in order. A narrow side strip carries the diagram code, such as SII 003 Method.</p></div>
+  <div class="body" style="display:grid;grid-template-columns:1.12fr 1fr;gap:24px;align-items:start">
+    <div style="display:grid;gap:18px">
+      <img src="fig/blueprint.jpg" alt="" style="width:100%;display:block;box-shadow:0 0 0 1px var(--line)">
+      <img src="fig/loop.jpg" alt="" style="width:100%;display:block;box-shadow:0 0 0 1px var(--line)">
+    </div>
+    <div style="display:grid;gap:22px">
+      <img src="fig/index-diagram.jpg" alt="" style="width:100%;display:block;box-shadow:0 0 0 1px var(--line)">
+      <div class="cols c3" style="gap:20px">
+        <div class="rule" style="padding-top:12px"><p class="lab b">Boxes</p><p style="margin-top:8px;font-size:14.5px">White at 15% on blue, or solid white for the result. Corner brackets, mono labels.</p></div>
+        <div class="rule" style="padding-top:12px"><p class="lab b">Flow</p><p style="margin-top:8px;font-size:14.5px">Dashed white lines, 3 on 6. Small solid arrowheads. Left to right.</p></div>
+        <div class="rule" style="padding-top:12px"><p class="lab b">Dot</p><p style="margin-top:8px;font-size:14.5px">One dot with a halo. It lights each box it reaches, then loops.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 11 IMAGERY -->
+<section class="pg" id="p11">
+  <div class="top"><span class="lab">SII Brand Guidelines</span><span class="lab">11 · Imagery</span></div>
+  <div class="head" style="padding-bottom:30px"><div><p class="lab b" style="margin-bottom:22px"><span class="d"></span>Specimens</p><h2>Life, drawn in points<br>of <span class="it">light</span></h2></div>
+    <p>Our pictures are point-cloud specimens: white points on specimen blue. Radiolaria, glass sponges, neurons, dividing cells. No stock photography, no lab clichés, no gradients or glow. Crop generously and let one specimen fill the frame.</p></div>
+  <div class="body cols" style="grid-template-columns:repeat(5,1fr);gap:14px">
+    <div style="background:var(--spec)"><img class="fig" src="../../05_Imagery/Specimens/SII_specimen_radiolaria_square.jpg" alt=""></div>
+    <div style="background:var(--spec)"><img class="fig" src="../../05_Imagery/Specimens/SII_specimen_sponge_square.jpg" alt=""></div>
+    <div style="background:var(--spec)"><img class="fig" src="../../05_Imagery/Specimens/SII_specimen_purkinje_square.jpg" alt="" style="object-position:50% 75%"></div>
+    <div style="background:var(--spec)"><img class="fig" src="../../05_Imagery/Specimens/SII_specimen_division_square.jpg" alt=""></div>
+    <div style="background:var(--spec)"><img class="fig" src="../../05_Imagery/Specimens/SII_specimen_network2_square.jpg" alt=""></div>
+  </div>
+  <p class="mono" style="margin-top:16px">Specimen art by Kyle for SII. Use within SII materials. Ask before passing the files to third parties.</p>
+</section>
+
+<!-- 12 SURFACES -->
+<section class="pg stmt" id="p12" style="padding-bottom:0">
+  <div class="top"><span class="lab" style="color:#1f3f9e">SII Brand Guidelines</span><span class="lab" style="color:#1f3f9e">12 · Statements</span></div>
+  <div class="head" style="padding-bottom:28px"><div><p class="lab b" style="margin-bottom:22px"><span class="d"></span>Statement sections</p><h2 style="color:var(--navy)">Big ideas get a page<br>of their <span class="it">own</span></h2></div>
+    <p style="color:#2b3d6e">Mission lines and key claims sit centred on statement blue with a blue dot lattice and two corner brackets. Text is navy, set light and large. Pages otherwise alternate paper, mist and slate.</p></div>
+  <div class="body" style="margin:0 -80px;overflow:hidden"><img class="fig" src="fig/mission.jpg" alt="" style="object-position:50% 46%"></div>
+</section>
+
+<!-- 13 MOTION -->
+<section class="pg" id="p13">
+  <div class="top"><span class="lab">SII Brand Guidelines</span><span class="lab">13 · Motion</span></div>
+  <div class="head"><div><p class="lab b" style="margin-bottom:22px"><span class="d"></span>Movement</p><h2>Slow, precise,<br>and on <span class="it">purpose</span></h2></div>
+    <p>Motion shows the dot at work. Everything else rises into place once and stays still. With reduced motion turned on, show the final state.</p></div>
+  <div class="body"><table class="big">
+    <tr><td>Type-on</td><td>Statements type 2 characters every 16 ms. The caret becomes the blue full stop.</td></tr>
+    <tr><td>Hop</td><td>The dot hops word to word in Define · Measure · Verify, one hop every 1.5 s, on an arc.</td></tr>
+    <tr><td>Step sequencer</td><td>In diagrams the dot travels each step in 0.9 s, waits 0.32 s, pauses 1.5 s at the end. The box it reaches lights up for 1.1 s.</td></tr>
+    <tr><td>Rise</td><td>Content rises 10% and fades in over 0.6 s, easing cubic-bezier(.16, 1, .3, 1), staggered 0.05 to 0.15 s.</td></tr>
+    <tr><td>Hover</td><td>Colour only, 0.3 s. Button dots shift 3 px right.</td></tr>
+    <tr><td>Video</td><td>Specimen loops play slowly, muted, without cuts. Files in 05_Imagery/Motion.</td></tr>
+  </table></div>
+</section>
+
+<!-- 14 WRITING -->
+<section class="pg" id="p14">
+  <div class="top"><span class="lab">SII Brand Guidelines</span><span class="lab">14 · Writing</span></div>
+  <div class="head"><div><p class="lab b" style="margin-bottom:22px"><span class="d"></span>Voice</p><h2>Say what is true<br><span class="it">today</span></h2></div>
+    <p>We write like a careful scientist: plain, exact, calm. The page should hold up if a reviewer reads it line by line.</p></div>
+  <div class="body cols c2" style="gap:56px">
+    <table class="big">
+      <tr><td style="color:var(--blue)">Do</td><td></td></tr>
+      <tr><td>Describe the work</td><td>“We evaluate what AI can do in science.”</td></tr>
+      <tr><td>Mark plans as plans</td><td>“We plan to work with partner labs.”</td></tr>
+      <tr><td>Give numbers with units</td><td>“15 capabilities, 34 proposed tests.”</td></tr>
+      <tr><td>Use sentence case</td><td>Headlines, buttons and labels alike.</td></tr>
+    </table>
+    <table class="big">
+      <tr><td class="no">Avoid</td><td></td></tr>
+      <tr><td>Claiming discovery</td><td>SII measures and verifies. It does not discover.</td></tr>
+      <tr><td>Referee language</td><td>No “referee”, “scoreboard” or “grading the labs”.</td></tr>
+      <tr><td>Superlatives</td><td>No “first”, “only”, “breakthrough”, “revolutionary”.</td></tr>
+      <tr><td>Punctuation tics</td><td>No dashes, no exclamation marks.</td></tr>
+    </table>
+  </div>
+</section>
+
+<!-- 15 FILES -->
+<section class="pg slate" id="p15">
+  <div class="top"><span class="lab">SII Brand Guidelines</span><span class="lab">15 · Files</span></div>
+  <div class="head"><div><p class="lab b" style="margin-bottom:22px"><span class="d"></span>What is in the kit</p><h2>Everything you need,<br>in one <span class="it">folder</span></h2></div>
+    <p>Start with 06_Templates for social profiles and slides. Install the fonts in 02_Fonts before opening any template. When in doubt, look at sci-intelligence.org.</p></div>
+  <div class="body cols c3" style="grid-template-rows:auto auto;align-content:start;row-gap:30px">
+    <div class="rule"><p class="lab b">01_Logo</p><p style="margin-top:8px">Wordmark, compact mark SII., favicon S. SVG and transparent PNG.</p></div>
+    <div class="rule"><p class="lab b">02_Fonts</p><p style="margin-top:8px">Geist Light, Regular, Medium, Geist Mono, Newsreader Light Italic. OFL licences.</p></div>
+    <div class="rule"><p class="lab b">03_Color</p><p style="margin-top:8px">Tokens as CSS and JSON, with roles.</p></div>
+    <div class="rule"><p class="lab b">04_Elements</p><p style="margin-top:8px">Dot, live dot, corner brackets, lattice and grid tiles, pixel grain, flow line, backgrounds.</p></div>
+    <div class="rule"><p class="lab b">05_Imagery</p><p style="margin-top:8px">Specimen images, square and wide, and two motion loops.</p></div>
+    <div class="rule"><p class="lab b">06_Templates</p><p style="margin-top:8px">Avatar, X and LinkedIn headers, slide cover and content backgrounds.</p></div>
+  </div>
+  <div style="display:flex;align-items:center;justify-content:space-between;border-top:1px solid var(--line-d);padding-top:22px">
+    <img src="../../01_Logo/Wordmark/SII_wordmark_horizontal_white.svg" style="width:380px;margin-left:-12px" alt="">
+    <p class="lab">sci-intelligence.org</p>
+  </div>
+</section>
+
+</body>
+</html>

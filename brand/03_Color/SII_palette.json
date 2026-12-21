@@ -1,0 +1,98 @@
+[
+  {
+    "name": "SII Blue",
+    "value": "#1848D0",
+    "role": "The dot, links, the one saturated colour. Logo full stop on light grounds.",
+    "group": "Accent"
+  },
+  {
+    "name": "Blue on dark",
+    "value": "#5B82FF",
+    "role": "The dot and logo full stop on slate or black.",
+    "group": "Accent"
+  },
+  {
+    "name": "Bright blue",
+    "value": "#3D74F0",
+    "role": "Hover and focus states, live labels on paper.",
+    "group": "Accent"
+  },
+  {
+    "name": "Specimen blue",
+    "value": "#2956D3",
+    "role": "Ground of the point-cloud specimen images.",
+    "group": "Surface"
+  },
+  {
+    "name": "Diagram blue",
+    "value": "#80B1EE",
+    "role": "Ground of diagrams and blueprint panels.",
+    "group": "Surface"
+  },
+  {
+    "name": "Diagram side",
+    "value": "#3F7EE6",
+    "role": "Narrow side strip next to a diagram panel.",
+    "group": "Surface"
+  },
+  {
+    "name": "Statement blue",
+    "value": "#D3E2FB",
+    "role": "Ground of mission and statement sections.",
+    "group": "Surface"
+  },
+  {
+    "name": "Paper",
+    "value": "#F9FAFD",
+    "role": "Default page ground.",
+    "group": "Ground"
+  },
+  {
+    "name": "Mist",
+    "value": "#E3EFFB",
+    "role": "Alternate section ground.",
+    "group": "Ground"
+  },
+  {
+    "name": "Slate",
+    "value": "#2F3641",
+    "role": "Dark sections and footer.",
+    "group": "Ground"
+  },
+  {
+    "name": "Ink",
+    "value": "#15181C",
+    "role": "Headlines and body text on paper.",
+    "group": "Text"
+  },
+  {
+    "name": "Ink soft",
+    "value": "#5D6773",
+    "role": "Body copy and secondary text.",
+    "group": "Text"
+  },
+  {
+    "name": "Ink faint",
+    "value": "#8A94A0",
+    "role": "Captions and inactive labels.",
+    "group": "Text"
+  },
+  {
+    "name": "Navy",
+    "value": "#0F1E4A",
+    "role": "Text on statement blue.",
+    "group": "Text"
+  },
+  {
+    "name": "Tint",
+    "value": "#CAD6FB",
+    "role": "Highlight and soft button fill.",
+    "group": "Accent"
+  },
+  {
+    "name": "Hairline",
+    "value": "rgba(64,130,235,.24)",
+    "role": "All rules and frame lines on light grounds. Never grey.",
+    "group": "Line"
+  }
+]

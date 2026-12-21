@@ -1003,3 +1003,10 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
 /* tagline: break after "open" on narrow screens so "of" never sits alone */
 .br-m { display: none; }
 @media (max-width: 760px) { .br-m { display: inline; } }
+
+/* About band: every verb carries a marker; the filled dot steps Define, Measure, Verify */
+:is([data-page="about"], [data-view="about"]) .page-band .ov .h span:first-child::before { display: none; }
+:is([data-page="about"], [data-view="about"]) .page-band .ov .verbs3 > div em::before { content: ''; display: inline-block; width: 7px; height: 7px; border-radius: 50%; box-sizing: border-box; border: 1px solid rgba(255,255,255,.6); background: transparent; margin-right: 10px; vertical-align: middle; transition: background-color .35s ease, border-color .35s ease, box-shadow .35s ease; }
+:is([data-page="about"], [data-view="about"]) .page-band .ov .verbs3 > div.on em::before { background: #fff; border-color: #fff; box-shadow: 0 0 0 4px rgba(255,255,255,.18); }
+:is([data-page="about"], [data-view="about"]) .page-band .ov .verbs3 > div span { transition: opacity .35s ease; }
+:is([data-page="about"], [data-view="about"]) .page-band .ov .verbs3 > div:not(.on) span { opacity: .62; }

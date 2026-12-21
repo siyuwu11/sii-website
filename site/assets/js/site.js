@@ -443,3 +443,13 @@
     }), { threshold: .2 }).observe(svg)
   })
 })()
+
+;(() => {
+  const run = () => {
+    const rows = [...document.querySelectorAll('[data-page="about"] .page-band .ov .verbs3 > div')]
+    if (rows.length < 2 || matchMedia('(prefers-reduced-motion: reduce)').matches) return
+    let i = 0
+    setInterval(() => { i = (i + 1) % rows.length; rows.forEach((r, k) => r.classList.toggle('on', k === i)) }, 2200)
+  }
+  document.readyState === 'loading' ? document.addEventListener('DOMContentLoaded', run) : run()
+})()

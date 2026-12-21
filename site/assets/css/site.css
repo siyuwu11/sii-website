@@ -999,3 +999,7 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .bench-row { grid-template-columns: 1fr; gap: 8px; padding: 18px 16px; }
   .sec-head.partners { padding-top: 28px; }
 }
+
+/* tagline: break after "open" on narrow screens so "of" never sits alone */
+.br-m { display: none; }
+@media (max-width: 760px) { .br-m { display: inline; } }

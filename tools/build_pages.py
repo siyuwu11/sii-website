@@ -29,7 +29,7 @@ def head(title, desc):
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{title} · Scientific Intelligence Institute</title>
-<meta name="claude:search" content="Website of the Scientific Intelligence Institute, a nonprofit research institute for artificial intelligence. Visitors read about the Scientific Intelligence Index, the Grand Challenges on aging and the research plans. Editorial serif headlines, grainy blue imagery and a single blue dot that runs through the pages.">
+<meta name="claude:search" content="Website of the Scientific Intelligence Institute, a nonprofit research institute for artificial intelligence. Visitors read about the Scientific Intelligence Index, the Grand Challenges on aging and how AI is evaluated. Editorial serif headlines, grainy blue imagery and a single blue dot that runs through the pages.">
 <meta name="description" content="{desc}">
 <meta name="theme-color" content="#f9fafd">
 <link rel="icon" href="assets/logo/SII_mark_black.svg" type="image/svg+xml">
@@ -115,9 +115,16 @@ index_body = hero('Measure', ['Scientific Intelligence', 'Index'], 'spec-network
       <div class="cols3">
         <div class="rv stag-1"><div><p class="label eyebrow-s">01</p><h3 class="subhead">Same evidence</h3></div><p class="body">Models and scientists submit predictions from the same evidence before they see the outcome.</p></div>
         <div class="rv stag-2"><div><p class="label eyebrow-s">02</p><h3 class="subhead">Independent scoring</h3></div><p class="body">Independent reviewers score those predictions against the experimental results.</p></div>
-        <div class="rv stag-3"><div><p class="label eyebrow-s">03</p><h3 class="subhead">Fixed in advance</h3></div><p class="body">Under the proposed rules, each round begins with a scoring method and a baseline fixed in advance. Models developed with the Institute serve as baselines and stay out of the rankings.</p></div>
+        <div class="rv stag-3"><div><p class="label eyebrow-s">03</p><h3 class="subhead">Fixed in advance</h3></div><p class="body">Under the proposed rules, each round begins with a scoring method and a baseline fixed in advance. The Institute does not build the models it ranks.</p></div>
       </div>
       <div class="rule"></div>
+      <div class="bench">
+        <div class="sec-head" style="padding-bottom:0">
+          <div><p class="label eyebrow-s">Benchmarks</p><h2 class="title-s lines" id="bench-title">Benchmarks behind the Index</h2></div>
+          <p class="body rv">Rounds can draw on public benchmarks alongside blind evaluations. Members of our team contributed to the benchmark below. Each benchmark keeps its own credits and terms of use.</p>
+        </div>
+        <a class="bench-row rv" href="https://kejunying-lab.github.io/RawSci-Bench/" target="_blank" rel="noopener"><span class="label">Benchmark</span><b>RawSci-Bench</b><span class="body">Tasks, controls and results from a benchmark of model reasoning on raw scientific data.</span><span class="link">Explore {BD}</span></a>
+      </div>
     </div>
   </section>
 
@@ -193,63 +200,30 @@ ch_body = hero('Define', ['Grand Challenges'], 'spec-weave-w', 'A glass sponge, 
         <div class="rv stag-3"><div><p class="label eyebrow-s">03</p><h3 class="subhead">Stay open until met</h3></div><p class="body">A problem stays open until the evidence meets the standard set for the full question.</p></div>
       </div>
       <div class="rule"></div>
+      <div class="sec-head partners" style="padding-bottom:0">
+        <div><p class="label eyebrow-s">Partner labs</p><h3 class="title-s lines">Who decides each round</h3></div>
+        <p class="body-l rv">We plan to work with labs that hold unpublished results or can run new experiments. Their measurements, read by independent reviewers, decide each round.</p>
+      </div>
       <div style="padding:40px 24px 0"><a class="btn btn-line" href="the-index.html">How the Index works {BD}</a></div>
     </div>
   </section>'''
 page('challenges.html', 'challenges', 'Grand Challenges', 'Open problems in science, starting with seven questions on aging.', ch_body)
 
-# ---------------- Research ----------------
-R = [
-  ('Data across species', 'spec-trio', 'Three radiolarians of different sizes, drawn in light', 'blue', 'Across species', 'Species vary widely in lifespan and their ability to repair damage. Records from different labs can be hard to compare. We plan to collect and organize measurements across molecules, cells and tissues using common methods.'),
-  ('Experiments and validation', 'spec-brain', 'A human brain drawn in points of light', 'mark', 'Starting with the brain', 'We plan to begin with the brain, using common protocols to compare how cells from different species respond to the same intervention. Each measurement can help us decide which hypotheses to pursue and what evidence to gather next.'),
-  ('Reference models', 'spec-folds', 'Folded neural tissue drawn in points of light', 'blue', 'Reproducible baselines', 'To tell how much a new model has improved, researchers need a reliable point of comparison. We plan to provide reproducible baselines so researchers can tell which changes led to an improvement.'),
-]
-rows = ''.join(f'''
-      <article class="split">
-        <div><div class="media grain" style="height:520px"><div class="par"><img src="assets/media/{img}.jpg" alt="{alt}" loading="lazy"></div><span class="chip" style="left:8%;top:{[62,30,70][i]}%"><i></i><span>{chip}</span></span>{[O.ATLAS, O.SAME, O.BASE][i]}</div></div>
-        <div class="txt"><p class="label eyebrow-s">Plan {i+1:02d}</p><h3 class="title lines">{t}</h3><p class="body-l rv">{b}</p></div>
-      </article>''' for i, (t, img, alt, c, chip, b) in enumerate(R))
-re_body = hero('Advance', ['Research'], 'spec-division-w', 'A dividing cell drawn in points of light',
-    'We plan to work with partner labs to run experiments, build an open atlas of life across species and release reference models.',
-    '<p class="body-l">Researchers everywhere can use these resources to verify findings, compare methods and test new ideas.</p>',
-    chip='Partner labs', pos='50% 50%', ov=O.RES, cpos='left:6%;top:28%;--lead:270px') + f'''
-  <section class="sec mist pad" aria-label="Research plans">
-    <div class="frame">{rows}
-    </div>
-  </section>
-
-  <section class="sec mist card-sec" aria-labelledby="res-title" style="padding-top:0">
-    <div class="frame">
-      {RESOURCES}
-    </div>
-  </section>'''
-page('research.html', 'research', 'Research', 'Experiments, data across species and reference models, with open resources from our team.', re_body)
-
 # ---------------- About ----------------
 ab_body = hero('About', ['Scientific Intelligence', 'Institute'], 'spec-folds-w', 'Folded neural tissue drawn in points of light',
-    'A nonprofit AI lab dedicated to defining, measuring and advancing scientific intelligence.',
+    'A nonprofit institute dedicated to defining and measuring scientific intelligence.',
     '<p class="body-l">We envision a future in which scientists and AI learn from each other, our capacity for discovery keeps growing, and everyone can take part.</p>',
     chip='Nonprofit', pos='50% 50%', ov=O.ABOUT_L, cpos='right:6%;top:30%;--lead:250px', lead='l') + f'''
-  <section class="sec mist pad" aria-labelledby="grow-title">
+  <section class="sec mist pad" aria-labelledby="work-title">
     <div class="frame">
       <div class="sec-head" style="padding-bottom:56px">
-        <div><p class="label eyebrow-s">Two sources</p><h2 class="title lines" id="grow-title">How scientific intelligence grows</h2></div>
-        <p class="body-l rv">We learn from scientists how to recognize a question worth pursuing, and from evolution by comparing how different species meet the same challenge.</p>
-      </div>
-    </div>
-    <div class="frame">
-      {SPLITS}
-    </div>
-    <div class="frame" style="margin-top:72px">
-      <div class="rule"></div>
-      <div class="sec-head" style="padding-bottom:40px">
-        <div><p class="label eyebrow-s">Our work</p><h2 class="title-s lines">We start in the life sciences</h2></div>
-        <p class="body rv">Our Grand Challenges identify questions worth sustained effort. The Scientific Intelligence Index independently assesses AI’s scientific capabilities. We also plan to run experiments with partner labs, collect new data and share datasets and reference models.</p>
+        <div><p class="label eyebrow-s">Our work</p><h2 class="title lines" id="work-title">We start in the life sciences</h2></div>
+        <p class="body-l rv">Our Grand Challenges identify questions worth sustained effort and agree in advance on the evidence that would settle them. The Scientific Intelligence Index independently assesses what AI can do in science. We plan to work with partner labs whose results decide each round.</p>
       </div>
       <div class="facts">
         <a class="rv stag-1" href="challenges.html"><span class="label verb">Define</span><div><h3 class="subhead">Grand Challenges</h3><span class="link" style="margin-top:16px">Open {BD}</span></div></a>
         <a class="rv stag-2" href="the-index.html"><span class="label verb">Measure</span><div><h3 class="subhead">Scientific Intelligence Index</h3><span class="link" style="margin-top:16px">Open {BD}</span></div></a>
-        <a class="rv stag-3" href="research.html"><span class="label verb">Advance</span><div><h3 class="subhead">Research</h3><span class="link" style="margin-top:16px">Open {BD}</span></div></a>
+        <a class="rv stag-3" href="the-index.html"><span class="label verb">Verify</span><div><h3 class="subhead">Evaluation methods</h3><span class="link" style="margin-top:16px">Open {BD}</span></div></a>
       </div>
     </div>
   </section>
@@ -257,7 +231,7 @@ ab_body = hero('About', ['Scientific Intelligence', 'Institute'], 'spec-folds-w'
   <section class="statement mission" aria-label="Why independence matters">
     <div class="frame">
       <p class="eyebrow">Why independence matters</p>
-      <h2 class="type-on">We conduct research and design evaluations. Under our proposed rules, models we help develop serve only as baselines. Independent reviewers score submissions using criteria published in advance.</h2>
+      <h2 class="type-on">We design evaluations and do not build the models we rank. Independent reviewers score submissions using criteria published in advance.</h2>
       <div class="mission-cta rv"><a class="btn btn-mark" style="height:44px" href="the-index.html">Read the evaluation methods {BD}</a></div>
     </div>
   </section>
@@ -267,4 +241,4 @@ ab_body = hero('About', ['Scientific Intelligence', 'Institute'], 'spec-folds-w'
       {VISION}
     </div>
   </section>'''
-page('about.html', 'about', 'About', 'The Scientific Intelligence Institute is a nonprofit AI lab dedicated to defining, measuring and advancing scientific intelligence.', ab_body)
+page('about.html', 'about', 'About', 'The Scientific Intelligence Institute is a nonprofit institute dedicated to defining and measuring scientific intelligence.', ab_body)

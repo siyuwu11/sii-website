@@ -5,10 +5,10 @@
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches
   const page = document.body.dataset.page || 'home'
   const small = () => innerWidth <= 860
-  // One-document mode: all pages live in <div class="view"> blocks and the hash picks one (#index, #challenges, #research, #about)
+  // One-document mode: all pages live in <div class="view"> blocks and the hash picks one (#index, #challenges, #about)
   const VIEWS = $$('.view')
   const SPA = VIEWS.length > 0
-  const ROUTE = { 'index.html': 'home', 'the-index.html': 'index', 'challenges.html': 'challenges', 'research.html': 'research', 'about.html': 'about' }
+  const ROUTE = { 'index.html': 'home', 'the-index.html': 'index', 'challenges.html': 'challenges', 'about.html': 'about' }
   const href = f => SPA ? '#' + ROUTE[f] : f
   const ROOTS = SPA ? VIEWS : [document]
 
@@ -17,7 +17,6 @@
     ['about.html', 'About', 'about'],
     ['challenges.html', 'Grand Challenges', 'challenges'],
     ['the-index.html', 'Index', 'index'],
-    ['research.html', 'Research', 'research'],
   ]
   const btnDot = '<span class="bd" aria-hidden="true"></span>'
   const header = document.createElement('header')
@@ -44,14 +43,12 @@
     <div class="frame">
       <div class="f-l">
         <img src="assets/logo/SII_logo_horizontal_white.svg" alt="Scientific Intelligence Institute" width="290" height="18">
-        <p>Define, measure and advance scientific intelligence<span class="dot" aria-hidden="true"></span></p>
+        <p>Define, measure and verify scientific intelligence<span class="dot" aria-hidden="true"></span></p>
       </div>
       <div class="f-r">
         <ul><li class="label">Institute</li>${NAV.map(([h, l]) => `<li><a href="${href(h)}">${l}</a></li>`).join('')}</ul>
-        <ul><li class="label">Open resources</li>
+        <ul><li class="label">Benchmarks</li>
           <li><a href="https://kejunying-lab.github.io/RawSci-Bench/" target="_blank" rel="noopener">RawSci-Bench</a></li>
-          <li><a href="https://github.com/albert-ying/MethylGPT" target="_blank" rel="noopener">MethylGPT</a></li>
-          <li><a href="https://bio-learn.github.io/" target="_blank" rel="noopener">Biolearn</a></li>
         </ul>
       </div>
     </div>
@@ -330,7 +327,7 @@
 
   /* ---------- one-document router ---------- */
   if (SPA) {
-    const TITLES = { home: 'Scientific Intelligence Institute', index: 'Scientific Intelligence Index', challenges: 'Grand Challenges', research: 'Research', about: 'About' }
+    const TITLES = { home: 'Scientific Intelligence Institute', index: 'Scientific Intelligence Index', challenges: 'Grand Challenges', about: 'About' }
     const show = first => {
       const k = location.hash.slice(1)
       if (k && !TITLES[k]) return

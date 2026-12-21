@@ -45,7 +45,7 @@ FLOW3 = lambda a, b, c: f'''<svg viewBox="0 0 330 70"><g transform="translate(14
 <path class="ln dr" pathLength="1" d="M86 34 H 105"/><path class="ln dr" pathLength="1" d="M195 34 H 214"/></g></svg>'''
 RES = box('', 'right:5%;bottom:10%;width:min(330px,86%)', 'Plan', 'Partner labs', FLOW3('DATA', 'EXPERIMENTS', 'MODELS'))
 
-ABOUT = box('', 'right:5%;top:12%;width:min(450px,88%)', 'Institute', 'SII', '<div class="verbs3"><div class="on"><em>Define</em><span>Grand Challenges</span></div><div><em>Measure</em><span>The Index</span></div><div><em>Advance</em><span>Research</span></div></div>')
+ABOUT = box('', 'right:5%;top:12%;width:min(450px,88%)', 'Institute', 'SII', '<div class="verbs3"><div class="on"><em>Define</em><span>Grand Challenges</span></div><div><em>Measure</em><span>The Index</span></div><div><em>Verify</em><span>Blind evaluation</span></div></div>')
 
 # research rows
 ATLAS = box('', 'right:6%;top:7%;width:min(300px,84%)', 'Common methods', 'Atlas', '''

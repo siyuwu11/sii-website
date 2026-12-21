@@ -1,6 +1,6 @@
 """Builds a one-document copy of the site for hosts that serve a single page (such as the claude.ai preview).
-All five pages go into one index.html as <div class="view"> blocks; site.js shows one per hash
-(#index, #challenges, #research, #about; no hash = home). Assets are copied unchanged.
+All four pages go into one index.html as <div class="view"> blocks; site.js shows one per hash
+(#index, #challenges, #about; no hash = home). Assets are copied unchanged.
 Run: python3 tools/build_spa.py <output folder>
 """
 import re
@@ -11,7 +11,7 @@ from pathlib import Path
 SITE = Path(__file__).resolve().parent.parent / 'site'
 OUT = Path(sys.argv[1]).resolve()
 PAGES = [('home', 'index.html'), ('index', 'the-index.html'), ('challenges', 'challenges.html'),
-         ('research', 'research.html'), ('about', 'about.html')]
+         ('about', 'about.html')]
 ROUTE = {f: k for k, f in PAGES}
 
 
@@ -21,7 +21,7 @@ def main_of(html):
 
 
 def relink(s):
-    return re.sub(r'href="(index|the-index|challenges|research|about)\.html"',
+    return re.sub(r'href="(index|the-index|challenges|about)\.html"',
                   lambda m: f'href="#{ROUTE[m.group(1) + ".html"]}"', s)
 
 

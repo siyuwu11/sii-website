@@ -984,3 +984,18 @@ ul, ol { margin: 0; padding: 0; list-style: none; }
   .hop-verbs { font-size: 21px; margin-top: 44px; }
   .hop-verbs > span { gap: 22px; }
 }
+
+/* ===== Scope 12/21: benchmarks list (Index) and partner-labs note (Challenges) ===== */
+.bench { padding: 56px 0 8px; }
+.bench .sec-head { padding-top: 0; margin-bottom: 32px; }
+.bench-row { display: grid; grid-template-columns: 160px 1fr 2fr auto; gap: 24px; align-items: baseline; padding: 22px 24px; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); transition: background-color .4s ease; }
+.bench-row:hover { background: rgba(255,255,255,.55); }
+.bench-row .label { color: var(--dot); }
+.bench-row b { font: 300 24px/1.2 var(--sans); letter-spacing: -.02em; }
+.bench-row .body { color: var(--ink-soft, inherit); }
+.sec-head.partners { padding-top: 40px; }
+@media (max-width: 760px) {
+  .bench { padding-top: 40px; }
+  .bench-row { grid-template-columns: 1fr; gap: 8px; padding: 18px 16px; }
+  .sec-head.partners { padding-top: 28px; }
+}
